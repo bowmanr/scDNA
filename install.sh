@@ -47,7 +47,7 @@ Rscript -e '
 if (!requireNamespace("devtools", quietly = TRUE)) {
     install.packages("devtools")
 }
-devtools::install(".",dependencies = TRUE,upgrade = "always")
+devtools::install(".",dependencies = TRUE)
 '
 
 echo "Cleaning up..."
